@@ -88,10 +88,51 @@ ADD COLUMN expiration_date DATE;
 
 
 
-SELECT * FROM medicines
-SELECT * FROM categories
-SELECT * FROM suppliers
 
+
+
+/*
+## Exercice 7 - Suppression
+
+Créer :
+
+```text
+test_table
+```
+
+puis :
+
+- supprimer la table ;
+- la recréer.
+
+Objectif : comprendre `DROP TABLE`.
+
+*/
+
+
+-- TABLE test_table
+CREATE TABLE test_table(
+	id SERIAL PRIMARY KEY,
+	name VARCHAR(50)
+);
+
+SELECT * FROM test_table;
+
+-- Suppression de la table test_table
+DROP TABLE test_table;
+
+
+-- TABLE test_table
+CREATE TABLE test_table(
+	id SERIAL PRIMARY KEY,
+	name VARCHAR(50)
+);
+
+SELECT * FROM medicines;
+SELECT * FROM categories;
+SELECT * FROM suppliers;
+
+SELECT * FROM test_table;
 
 
 
