@@ -1,0 +1,77 @@
+-- Database: pharmacy_db
+
+-- DROP DATABASE IF EXISTS pharmacy_db;
+
+CREATE DATABASE pharmacy_db
+    WITH
+    OWNER = postgres
+    ENCODING = 'UTF8'
+    LC_COLLATE = 'French_France.1252'
+    LC_CTYPE = 'French_France.1252'
+    LOCALE_PROVIDER = 'libc'
+    TABLESPACE = pg_default
+    CONNECTION LIMIT = -1
+    IS_TEMPLATE = False;
+
+
+
+
+/*
+Contexte :
+
+Une pharmacie souhaite stocker :
+
+- les médicaments ;
+- les fournisseurs ;
+- les catégories.
+
+Crée uniquement les tables.
+*/
+
+
+-- TABLE medicines
+CREATE TABLE medicines(
+	id SERIAL PRIMARY KEY,
+	name VARCHAR(100) NOT NULL,
+	description TEXT,
+	price NUMERIC(6,2) NOT NULL,
+	stock INT DEFAULT 0,
+	category_id INT,
+	supplier_id INT
+);
+
+
+
+-- TABLE categories
+CREATE TABLE categories(
+	id SERIAL PRIMARY KEY,
+	name VARCHAR(100) NOT NULL,
+	description TEXT
+);
+
+
+
+-- TABLE suppliers
+CREATE TABLE suppliers(
+	id SERIAL PRIMARY KEY,
+	name VARCHAR(100) NOT NULL,
+	address VARCHAR(150) NOT NULL,
+	email VARCHAR(150) NOT NULL UNIQUE,
+	phone VARCHAR(20) UNIQUE,
+	country VARCHAR(50)
+);
+
+
+
+SELECT * FROM medicines
+SELECT * FROM categories
+SELECT * FROM suppliers
+
+
+
+
+
+
+
+
+
