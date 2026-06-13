@@ -5,6 +5,7 @@ CREATE TABLE medicines(
 	description TEXT,
 	price NUMERIC(6,2) NOT NULL,
 	stock INT DEFAULT 0,
+    expiration_date DATE,
 	category_id INT,
 	supplier_id INT
 );

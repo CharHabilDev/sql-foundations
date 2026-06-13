@@ -63,6 +63,31 @@ CREATE TABLE suppliers(
 
 
 
+/*
+## Exercice 6 - Corriger un schéma
+
+Imagine que tu as créé :
+
+```text
+medicines
+```
+
+puis que tu réalises qu'il manque :
+
+```text
+expiration_date
+```
+
+Modifie la table sans la supprimer.
+*/
+
+
+-- TABLE medicines
+ALTER TABLE medicines
+ADD COLUMN expiration_date DATE;
+
+
+
 SELECT * FROM medicines
 SELECT * FROM categories
 SELECT * FROM suppliers
