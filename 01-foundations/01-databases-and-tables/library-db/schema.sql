@@ -1,0 +1,37 @@
+CREATE TABLE books(
+	id SERIAL PRIMARY KEY,
+	title VARCHAR(100) NOT NULL,
+	author VARCHAR(80) NOT NULL,
+    published_year INT,
+    genre VARCHAR(40)
+);
+
+
+CREATE TABLE students(
+	id SERIAL PRIMARY KEY,
+	firstname VARCHAR(100) NOT NULL,
+	lastname VARCHAR(100) NOT NULL,
+	email VARCHAR(150) UNIQUE NOT NULL,
+	birth_date DATE,
+	created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+
+
+CREATE TABLE teachers(
+	id SERIAL PRIMARY KEY,
+	firstname VARCHAR(100) NOT NULL,
+	lastname VARCHAR(100) NOT NULL,
+	email VARCHAR(150) NOT NULL UNIQUE,
+	hire_date TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+	department VARCHAR(100)
+);
+
+
+CREATE TABLE courses (
+	id SERIAL PRIMARY KEY,
+	title VARCHAR(100) NOT NULL,
+	description TEXT,
+	teacher_id INT REFERENCES teachers(id),
+	credits INT,
+	created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+)
