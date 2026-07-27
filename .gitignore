@@ -1,4 +1,30 @@
+# Logs
 *.log
+
+# Temporary files
 *.tmp
+*.temp
+
+# PostgreSQL backups
 *.backup
 *.dump
+*.sql.bak
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
+
+# JetBrains
+.idea/
+
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+venv/
+env/
