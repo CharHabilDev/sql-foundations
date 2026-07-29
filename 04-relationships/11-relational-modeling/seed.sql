@@ -1,0 +1,5 @@
+-- ==================================================
+-- Seed
+-- ==================================================
+-- Aucune donnée de démonstration.
+-- Les insertions nécessaires aux exercices sont réalisées dans tests.sql.
