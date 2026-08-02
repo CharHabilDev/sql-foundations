@@ -187,21 +187,23 @@ stock_movements
 - COALESCE
 - NULLIF
 
-### Chapitre 15 - Sous-requêtes
+### Chapitre 15 - Vues
+
+- CREATE VIEW
+- CREATE OR REPLACE VIEW
+- Mise à jour des vues (notions)
+
+### Chapitre 16 - Sous-requêtes
 
 - Sous-requêtes simples
 - Sous-requêtes corrélées
 
-### Chapitre 16 - CTE
+### Chapitre 17 - Expressions de table communes (CTE)
 
 - WITH
+- Plusieurs CTE
 - CTE récursifs (introduction)
-
-### Chapitre 17 - Vues
-
-- CREATE VIEW
-- Mise à jour des vues (notions)
-
+ 
 ### 🎯 Projet 5
 
 ```text
