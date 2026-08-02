@@ -70,8 +70,8 @@ Chaque chapitre contient :
 |--------|--------|
 | Foundations | ✅ |
 | Advanced Queries | ✅ |
-| Data Analysis | ⏳ |
-| Relationships | ⏳ |
+| Data Analysis | ✅ |
+| Relationships | ✅ |
 | Advanced SQL | ⏳ |
 | PostgreSQL Professional | ⏳ |
 | PostgreSQL Features | ⏳ |

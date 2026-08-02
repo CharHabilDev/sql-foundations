@@ -1,5 +1,26 @@
 # Changelog
 
+## v0.4-phase4-complete
+
+### Ajout
+
+- Chapitre 11 - Modélisation relationnelle
+- Chapitre 12 - Jointures
+- Chapitre 13 - Jointures avancées
+- Projet Pharmacy Stock Simulator
+
+---
+
+## v0.3-phase3-complete
+
+### Ajout
+
+- Chapitre 9 - Fonctions d'agrégation
+- Chapitre 10 - Groupements
+- Projet Expense Analyzer SQL
+
+---
+
 ## v0.2-phase2-complete
 
 ### Ajout
