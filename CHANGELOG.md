@@ -1,4 +1,14 @@
-# Changelog
+## v0.5-phase5-complete
+
+### Ajout
+
+- Chapitre 14 - Fonctions conditionnelles
+- Chapitre 15 - Vues
+- Chapitre 16 - Sous-requêtes
+- Chapitre 17 - Expressions de table communes (CTE)
+- Projet Sales Analytics Dashboard
+
+---
 
 ## v0.4-phase4-complete
 

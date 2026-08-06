@@ -72,7 +72,7 @@ Chaque chapitre contient :
 | Advanced Queries | ✅ |
 | Data Analysis | ✅ |
 | Relationships | ✅ |
-| Advanced SQL | ⏳ |
+| Advanced SQL | ✅ |
 | PostgreSQL Professional | ⏳ |
 | PostgreSQL Features | ⏳ |
 | PostgreSQL + Python | ⏳ |
